@@ -6,7 +6,6 @@ Interactive localhost UI covering:
 - Module 3: Natural Frequency Table (Cohort of 1,000)
 - Module 4: Monte Carlo Simulation (100,000 Individuals)
 - Module 5: Model Evaluation Metrics & Visualizations
-- Module 6: Team Contribution & Project Documentation
 """
 
 import os
@@ -91,7 +90,6 @@ menu_choice = st.sidebar.radio(
         "👥 Natural Frequency Table (1,000)",
         "🎲 Monte Carlo Simulation (100k)",
         "📊 Model Evaluation & Metrics",
-        "👥 Team Contribution & Report"
     ]
 )
 
@@ -313,27 +311,4 @@ elif menu_choice == "📊 Model Evaluation & Metrics":
         st.pyplot(fig2)
         plt.close()
 
-# ==========================================================
-# MODULE 6: TEAM CONTRIBUTION & REPORT
-# ==========================================================
-elif menu_choice == "👥 Team Contribution & Report":
-    st.markdown('<div class="main-header">👥 Team Contribution & Project Details</div>', unsafe_allow_html=True)
-    st.markdown('<div class="sub-header">MCA Semester I Mini Project: Roll Numbers 26 to 31</div>', unsafe_allow_html=True)
-
-    team_data = pd.DataFrame([
-        {"Roll No": 26, "Name": "Student 1 (Lead)", "Module Contribution": "System Architecture & Integration (main.py, Streamlit UI)"},
-        {"Roll No": 27, "Name": "Student 2", "Module Contribution": "Data Acquisition & Text Preprocessing (Regex, Tokenization)"},
-        {"Roll No": 28, "Name": "Student 3", "Module Contribution": "Multinomial Naive Bayes Algorithm from Scratch (Laplace Smoothing)"},
-        {"Roll No": 29, "Name": "Student 4", "Module Contribution": "Model Evaluation, Confusion Matrix & Metrics Calculation"},
-        {"Roll No": 30, "Name": "Student 5", "Module Contribution": "Bayesian Medical Calculator & 1,000-Person Natural Frequency Table"},
-        {"Roll No": 31, "Name": "Student 6", "Module Contribution": "Monte Carlo Simulation (100,000 Samples) & Project Report"}
-    ])
-    st.table(team_data)
-
-    st.subheader("Academic Abstract")
-    st.write("""
-    This project unifies statistical probability axioms, conditional probability, Bayes' Theorem, and Monte Carlo empirical simulation.
-    It demonstrates how Bayes' Theorem applies to both unstructured text classification (SMS Spam Filter) and clinical decision analysis (Medical Screening).
-    Through natural frequency formulation and a 100,000-sample NumPy simulation, the application clearly illustrates **Base Rate Neglect**, showing why accurate tests can result in a low probability of disease when the condition is rare.
-    """)
 

@@ -183,14 +183,3 @@ $$P(w \mid c) = \frac{\text{count}(w, c) + \alpha}{\sum_{w' \in V} \text{count}(
 3. **Medical Population Homogeneity:** Assumes constant prevalence across all sub-populations without adjusting for age, genetic markers, or lifestyle risk factors.
 
 ---
-
-## 9. Team Contributions (Roll No. 26 to 31)
-
-| Roll Number | Team Member Name     | Specific Core Responsibility                                                                                                                                |
-| :---------: | :------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   **26**    | Team Member 1 (Lead) | **Project Integration & Console Architecture:** Developed `main.py`, command-line interaction loop, menu dispatching, and system integration.               |
-|   **27**    | Team Member 2        | **Dataset Preparation & Preprocessing:** UCI dataset download, cleaning pipeline, regex tokenization in `text_preprocessing.py`, and data dictionary.       |
-|   **28**    | Team Member 3        | **Naive Bayes Implementation from Scratch:** Developed `spam_detection.py`, log-likelihood calculations, Laplace smoothing, and probability estimation.     |
-|   **29**    | Team Member 4        | **Model Evaluation & Visualizations:** Implemented `model_evaluation.py`, confusion matrix calculations, accuracy, precision, recall, and plotting scripts. |
-|   **30**    | Team Member 5        | **Medical Calculator & Natural Frequency:** Developed `medical_calculator.py` and `natural_frequency.py`, mathematical proofs, and step-by-step breakdowns. |
-|   **31**    | Team Member 6        | **Monte Carlo Simulation & Documentation:** Implemented `monte_carlo.py` using NumPy vectorization, test suite in `test_project.py`, and academic report.   |
