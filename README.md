@@ -1,10 +1,5 @@
 # Bayes Decision Assistant: Spam Filter and Medical Test Risk Calculator
-
-**MCA Semester I Mini Project: Mathematical Foundations with Python**  
-**Group Roll Numbers:** Roll No. 29
-
 ---
-
 ## 1. Project Introduction & Objectives
 
 Uncertainty is omnipresent in real-world decision-making. When an SMS filter evaluates whether an incoming text is spam or when a patient receives a positive medical screening result, decisions must be made using probabilistic evidence.
